@@ -1,0 +1,20 @@
+# Node modules
+frontend/node_modules/
+backend/node_modules/
+
+# Local environment files
+backend/.env
+frontend/.env
+
+# Terraform artifacts
+terraform/.terraform/
+terraform/*.tfstate
+terraform/*.tfstate.backup
+terraform/terraform.tfvars
+terraform/terraform.tfvars.json
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+node_modules/
+.DS_Store
